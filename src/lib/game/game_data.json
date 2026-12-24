@@ -804,7 +804,7 @@
         {
           "type": "resource",
           "id": "mineral",
-          "amount": 3200
+          "amount": 3600
         }
       ],
       "build_requirements": {
@@ -840,7 +840,7 @@
         ]
       },
       "max_per_planet": null,
-      "score_value": 21
+      "score_value": 23
     },
     {
       "id": "metal_mine",
@@ -1121,7 +1121,7 @@
         {
           "type": "resource",
           "id": "mineral",
-          "amount": 3200
+          "amount": 3600
         }
       ],
       "build_requirements": {
@@ -1157,7 +1157,7 @@
         ]
       },
       "max_per_planet": null,
-      "score_value": 21
+      "score_value": 23
     },
     {
       "id": "shipyard",
@@ -1652,7 +1652,7 @@
       "name": "Hospital",
       "tier": 2.5,
       "is_advanced": true,
-      "build_time_turns": 10,
+      "build_time_turns": 16,
       "cost": [
         {
           "type": "resource",
@@ -1662,7 +1662,7 @@
         {
           "type": "resource",
           "id": "mineral",
-          "amount": 24000
+          "amount": 16000
         }
       ],
       "build_requirements": {
@@ -1686,7 +1686,7 @@
           {
             "type": "resource",
             "id": "energy",
-            "amount": 20
+            "amount": 10
           }
         ],
         "effects": [
@@ -1699,7 +1699,7 @@
       },
       "max_per_planet": 1,
       "description": "Increases pop growth by +0.5%",
-      "score_value": 270
+      "score_value": 360
     },
     {
       "id": "metal_refinery",
