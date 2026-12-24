@@ -83,8 +83,6 @@ This split keeps the engine deterministic and testable while allowing the UI to 
 
 Game definitions are stored in `src/lib/game/game_data.json`, with supporting CSV/source files in the repository root. Research data is available in `src/lib/game/research_data.json`. Data import helpers live in `scripts/`.
 
-Living Quarters, Habitat, and Hospital were checked against the [public game manual API](https://beta.infiniteconflict.com/api/manual) on 2026-12-24: both housing buildings cost 3600 minerals; Hospital costs 16000 minerals, takes 16 turns, and consumes 10 energy per turn. Their stored asset scores follow `computeItemAssetScore` in `src/lib/game/scoring.ts`. The root CSVs are historical references, not runtime inputs; they have not been synchronized with these manual values. Regression coverage in `src/lib/game/__tests__/building-manual-data.test.ts` uses local definitions, without requiring the API during tests.
-
 ## Testing
 
 Run all tests with:
